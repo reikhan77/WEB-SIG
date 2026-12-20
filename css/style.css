@@ -665,6 +665,162 @@ body.dark-theme {
     }
 }
 
-.hero-stage-pill {
+.hero-stage-pill { display: none !important; }
+
+.stat-mini-card {
+    background: #19221c;
+    border: 1px solid rgba(231, 185, 97, 0.22);
+    border-radius: 10px;
+    padding: 10px 12px;
+    text-align: center;
+    height: 100%;
+}
+.stat-mini-card .val {
+    font-size: 1.05rem;
+    font-weight: 700;
+    color: #E7B961;
+    line-height: 1.2;
+}
+.stat-mini-card .lbl {
+    font-size: 0.72rem;
+    color: #cbd5e1;
+    margin-top: 2px;
+}
+.limit-note {
+    background: rgba(231, 185, 97, 0.08);
+    border-left: 3px solid #E7B961;
+    border-radius: 0 8px 8px 0;
+    padding: 10px 14px;
+    font-size: 0.8rem;
+    color: #d1d5db;
+}
+.data-table-scroll {
+    max-height: 46vh;
+}
+
+/* === Extended Article Content Styles === */
+.formula-card {
+    background: #19221c;
+    border: 1px solid rgba(231, 185, 97, 0.28);
+    border-radius: 12px;
+    padding: 16px;
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+}
+.formula-badge {
+    font-size: 0.72rem;
+    font-weight: 700;
+    color: #E7B961;
+    text-transform: uppercase;
+    letter-spacing: 0.04em;
+    margin-bottom: 6px;
+}
+.formula-math {
+    background: #0f1511;
+    border: 1px solid rgba(255, 255, 255, 0.08);
+    border-radius: 8px;
+    padding: 12px 10px;
+    margin: 10px 0;
+    text-align: center;
+    font-family: 'Cambria Math', 'Times New Roman', serif;
+    font-size: 1.08rem;
+    color: #f9fafb;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 6px;
+    flex-wrap: wrap;
+}
+.frac {
+    display: inline-flex;
+    flex-direction: column;
+    align-items: center;
+    vertical-align: middle;
+    line-height: 1.15;
+    font-size: 0.96em;
+}
+.frac .num {
+    border-bottom: 1.5px solid #e5e7eb;
+    padding: 0 5px 2px;
+}
+.frac .den {
+    padding: 2px 5px 0;
+}
+.formula-example {
+    background: rgba(231, 185, 97, 0.08);
+    border-radius: 8px;
+    padding: 8px 10px;
+    font-size: 0.78rem;
+    color: #e5e7eb;
+}
+.formula-example strong {
+    color: #E7B961;
+}
+.class-recap-wrap {
+    overflow-x: auto;
+    border: 1px solid rgba(231, 185, 97, 0.22);
+    border-radius: 10px;
+    background: #19221c;
+}
+.class-recap-wrap table {
+    font-size: 0.8rem;
+}
+.context-chip {
+    background: rgba(231, 185, 97, 0.1);
+    border: 1px solid rgba(231, 185, 97, 0.25);
+    border-radius: 8px;
+    padding: 8px 12px;
+    font-size: 0.82rem;
+}
+.context-chip b {
+    color: #E7B961;
+}
+.refs-details {
+    background: #19221c;
+    border: 1px solid rgba(231, 185, 97, 0.24);
+    border-radius: 12px;
+    padding: 12px 16px;
+}
+.refs-details summary {
+    cursor: pointer;
+    font-weight: 600;
+    color: #E7B961;
+    font-size: 0.9rem;
+    list-style: none;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+.refs-details summary::-webkit-details-marker {
     display: none;
+}
+.refs-list {
+    max-height: 220px;
+    overflow-y: auto;
+    margin: 12px 0 0;
+    padding-left: 20px;
+    font-size: 0.78rem;
+    color: #cbd5e1;
+    line-height: 1.5;
+}
+.refs-list li {
+    margin-bottom: 6px;
+}
+.refs-list a {
+    color: #E7B961;
+    word-break: break-all;
+}
+.insight-box {
+    background: #19221c;
+    border: 1px solid rgba(231, 185, 97, 0.22);
+    border-left: 3px solid #E7B961;
+    border-radius: 0 10px 10px 0;
+    padding: 12px 16px;
+    font-size: 0.83rem;
+    color: #d1d5db;
+}
+.qgis-map-frame {
+    height: 340px;
 }

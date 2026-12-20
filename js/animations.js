@@ -5,7 +5,6 @@
   // 1. HERO SILHOUETTE ANIMATION (#heroSilhouetteCanvas)
   // =========================================================================
   var heroCanvas = document.getElementById("heroSilhouetteCanvas");
-  var heroStageText = document.getElementById("heroStageText");
 
   if (heroCanvas && heroCanvas.getContext) {
     var hCtx = heroCanvas.getContext("2d");
@@ -423,9 +422,6 @@
       if (hTime >= HERO_STAGES[hStage].duration) {
         hTime = 0;
         hStage = (hStage + 1) % HERO_STAGES.length;
-        if (heroStageText) {
-          heroStageText.textContent = HERO_STAGES[hStage].label;
-        }
       }
 
       hCtx.save();
@@ -438,7 +434,6 @@
 
     window.addEventListener("resize", resizeHero);
     resizeHero();
-    if (heroStageText) heroStageText.textContent = HERO_STAGES[0].label;
     requestAnimationFrame(heroLoop);
   }
 
@@ -677,7 +672,7 @@
       aCtx.strokeRect(24, 356, 592, 44);
       aCtx.fillStyle = "#E7B961";
       aCtx.font = "bold 13px 'Open Sans', sans-serif";
-      aCtx.fillText("Gemuh + Ringinarum + Kangkung = 76% Total Panen (2.525 ha)", 44, 383);
+      aCtx.fillText("Gemuh + Ringinarum + Kangkung = 75,8% Total Panen (CR3) (2.525 ha)", 44, 383);
       aCtx.restore();
     }
 
