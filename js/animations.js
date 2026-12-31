@@ -563,12 +563,12 @@
           aRect(32, ry - 16, 216, 26, 6);
         }
 
-        aCtx.fillStyle = r.zero ? "#6b7280" : "#f3f4f6";
+        aCtx.fillStyle = r.zero ? "#9ca3af" : "#f3f4f6";
         aCtx.font = (r.top ? "bold " : "") + "12.5px 'Open Sans', sans-serif";
         aCtx.fillText(r.name, 40, ry);
 
         aCtx.textAlign = "right";
-        aCtx.fillStyle = r.top ? "#E7B961" : r.zero ? "#6b7280" : "#cbd5e1";
+        aCtx.fillStyle = r.top ? "#E7B961" : r.zero ? "#9ca3af" : "#cbd5e1";
         aCtx.fillText(r.val, 240, ry);
         aCtx.textAlign = "left";
       });
@@ -612,13 +612,13 @@
       aCtx.strokeRect(362, 60, 254, 280);
 
       var regions = [
-        { pts: [[415, 115], [465, 108], [472, 152], [420, 158]], color: "#96cc00", top: true },
-        { pts: [[438, 158], [492, 150], [498, 205], [442, 208]], color: "#003300", top: true },
-        { pts: [[400, 175], [442, 168], [445, 224], [398, 218]], color: "#2a8000", top: true },
-        { pts: [[494, 156], [540, 148], [545, 205], [498, 205]], color: "#55ff00", top: false },
-        { pts: [[382, 128], [418, 120], [422, 172], [380, 168]], color: "#aaff7f", top: false },
-        { pts: [[542, 140], [588, 155], [582, 215], [545, 205]], color: "#9ca3af", top: false },
-        { pts: [[402, 222], [538, 210], [568, 272], [428, 282]], color: "#9ca3af", top: false }
+        { pts: [[415, 115], [465, 108], [472, 152], [420, 158]], color: "#238b45", top: true },
+        { pts: [[438, 158], [492, 150], [498, 205], [442, 208]], color: "#00441b", top: true },
+        { pts: [[400, 175], [442, 168], [445, 224], [398, 218]], color: "#00441b", top: true },
+        { pts: [[494, 156], [540, 148], [545, 205], [498, 205]], color: "#238b45", top: false },
+        { pts: [[382, 128], [418, 120], [422, 172], [380, 168]], color: "#74c476", top: false },
+        { pts: [[542, 140], [588, 155], [582, 215], [545, 205]], color: "#f7fcf5", top: false },
+        { pts: [[402, 222], [538, 210], [568, 272], [428, 282]], color: "#f7fcf5", top: false }
       ];
 
       regions.forEach(function (reg) {
@@ -650,7 +650,7 @@
         drawMiniShallot(445, 134, 0.8 + pulse * 0.14);
       }
 
-      aCtx.fillStyle = "#003300";
+      aCtx.fillStyle = "#00441b";
       aRect(378, 304, 14, 14, 3);
       aCtx.strokeStyle = "#4b5563";
       aCtx.strokeRect(378, 304, 14, 14);
@@ -658,9 +658,9 @@
       aCtx.font = "11px 'Open Sans', sans-serif";
       aCtx.fillText("Pusat Panen", 398, 315);
 
-      aCtx.fillStyle = "#9ca3af";
+      aCtx.fillStyle = "#f7fcf5";
       aRect(486, 304, 14, 14, 3);
-      aCtx.fillStyle = "#9ca3af";
+      aCtx.fillStyle = "#d1d5db";
       aCtx.fillText("0 ha (Tanpa Panen)", 506, 315);
 
       // BOTTOM CALLOUT

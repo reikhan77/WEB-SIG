@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <title>web bamer</title>
 <meta content="width=device-width, initial-scale=1.0" name="viewport">
-<meta content="SIG, bawang merah, Kabupaten Kendal, luas panen" name="keywords">
+<meta content="SIG, bawang merah, Kabupaten Kendal, luas panen, peta tematik" name="keywords">
 <meta content="Pemetaan luas panen bawang merah per kecamatan di Kabupaten Kendal tahun 2025 menggunakan Sistem Informasi Geografis." name="description">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Comic+Relief:wght@400;700&family=Open+Sans:wght@400;600&display=swap" rel="stylesheet">
@@ -50,9 +50,9 @@
       <div class="container pb-2">
         <div class="row g-3">
           <div class="col-6 col-lg-3"><div class="hero-stat-card"><h3 class="text-primary mb-1">2.525 ha</h3><p class="mb-0 small">Total luas panen 2025</p></div></div>
-          <div class="col-6 col-lg-3"><div class="hero-stat-card"><h3 class="text-primary mb-1">13</h3><p class="mb-0 small">Kecamatan dengan panen</p></div></div>
-          <div class="col-6 col-lg-3"><div class="hero-stat-card"><h3 class="text-primary mb-1">7</h3><p class="mb-0 small">Kecamatan tanpa panen</p></div></div>
+          <div class="col-6 col-lg-3"><div class="hero-stat-card"><h3 class="text-primary mb-1">13 / 7</h3><p class="mb-0 small">Ada panen / tanpa panen</p></div></div>
           <div class="col-6 col-lg-3"><div class="hero-stat-card"><h3 class="text-primary mb-1">944 ha</h3><p class="mb-0 small">Terluas, Kec. Gemuh</p></div></div>
+          <div class="col-6 col-lg-3"><div class="hero-stat-card"><h3 class="text-primary mb-1">26,55%</h3><p class="mb-0 small">Tertinggi thd wilayah (Ringinarum)</p></div></div>
         </div>
       </div>
     </div>
@@ -66,16 +66,16 @@
       <div class="col-lg-6 wow fadeIn" data-wow-delay="0.1s">
         <h5 class="text-primary mb-2"><i class="fa fa-leaf me-2"></i>Tentang Project &amp; Latar Belakang</h5>
         <h1 class="display-6 mb-3">Dari Tabel Angka Menjadi Peta</h1>
-        <p class="small mb-2">Bawang merah adalah komoditas hortikultura strategis yang dikonsumsi setiap hari dan berpengaruh besar terhadap laju inflasi serta harga pangan. Karena rentan terhadap hama dan penyakit bercak ungu (<i>Alternaria porri</i>), pasokan mudah terganggu jika produksi hanya bertumpu pada sedikit wilayah.</p>
-        <p class="small mb-3">Data luas panen BPS Kabupaten Kendal tersedia dalam bentuk tabel angka per kecamatan, sehingga pola sebarannya sulit dibaca. Penelitian ini memetakan data tahun 2025 menggunakan SIG (QGIS) ke dalam 7 kelas bertingkat agar pusat panen dan wilayah tanpa panen terlihat jelas.</p>
+        <p class="small mb-2">Bawang merah adalah komoditas hortikultura penting yang memengaruhi laju inflasi dan harga pangan. Karena rentan terhadap hama dan penyakit yang dapat menyebabkan gagal panen, ketergantungan pada sedikit wilayah membuat pasokan mudah terganggu.</p>
+        <p class="small mb-3">Data luas panen BPS Kabupaten Kendal tersedia dalam bentuk tabel per kecamatan sehingga pola sebarannya sulit dilihat. Penelitian ini memetakan data tahun 2025 menggunakan QGIS ke dalam <b>lima kelas</b> bertingkat agar pusat panen dan wilayah kosong terlihat jelas.</p>
         <div class="row g-2 mb-3">
-          <div class="col-6"><div class="context-chip"><b>Nasional 2023:</b> 1,985 jt ton; Jateng urutan ke-2 (24% / 479,09 rb ton)</div></div>
-          <div class="col-6"><div class="context-chip"><b>Jateng 2025:</b> 584,03 rb ton (turun 3,93% dari tahun sebelumnya)</div></div>
-          <div class="col-6"><div class="context-chip"><b>3 Sentra Jateng:</b> Brebes (68,85%), Demak, dan Kendal</div></div>
-          <div class="col-6"><div class="context-chip"><b>Porsi Kendal 2025:</b> 4,41% (25,78 rb ton dari 2,53 rb ha)</div></div>
+          <div class="col-6"><div class="context-chip"><b>Nasional 2023:</b> 1,985 jt ton; Jateng ke-2 (24%)</div></div>
+          <div class="col-6"><div class="context-chip"><b>Jateng 2025:</b> Turun 3,93% dari tahun sebelumnya</div></div>
+          <div class="col-6"><div class="context-chip"><b>Porsi Kendal 2025:</b> 4,41% (25,78 rb ton / 2,53 rb ha)</div></div>
+          <div class="col-6"><div class="context-chip"><b>Konsentrasi CR3:</b> 75,8% (Gemuh, Ringinarum, Kangkung)</div></div>
         </div>
         <div class="insight-box">
-          <strong class="text-primary">Tujuan:</strong> Menyajikan sebaran luas panen bawang merah 2025 per kecamatan dalam peta tematik dan menjelaskan pola konsentrasinya (CR3 = <b>75,8%</b> dari Gemuh, Ringinarum, dan Kangkung).
+          <strong class="text-primary">Temuan Wilayah:</strong> Secara absolut terbesar adalah <b>Gemuh (944 ha)</b>, namun terhadap luas wilayahnya tertinggi berada di <b>Ringinarum (26,55%)</b> disusul Gemuh (<b>22,30%</b>).
         </div>
       </div>
       <div class="col-lg-6 wow fadeIn" data-wow-delay="0.3s">
@@ -89,44 +89,31 @@
 <section class="fullscreen-section section-dark-a" id="peta">
   <div class="container">
     <div class="text-center mb-3 wow fadeIn" data-wow-delay="0.1s">
-      <h5 class="text-primary mb-1"><i class="fa fa-leaf me-2"></i>Peta Interaktif QGIS</h5>
-      <h1 class="display-6">Sebaran Luas Panen per Kecamatan</h1>
+      <h5 class="text-primary mb-1"><i class="fa fa-leaf me-2"></i>Peta Interaktif QGIS (qgis2web)</h5>
+      <h1 class="display-6">Sebaran Luas Panen &amp; Batas Kecamatan</h1>
+      <p class="small opacity-75 mb-0">Gunakan tombol layer di pojok kanan atas peta untuk menampilkan/menyembunyikan <b>luas_panen</b> dan <b>Batas Kecamatan</b>.</p>
     </div>
-    <div class="row g-3">
-      <div class="col-lg-6 text-center">
-        <div class="dark-card rounded p-2">
-          <iframe class="qgis-map-frame" src="maps/peta-kendal/index.html" title="Webmap Peta Batas Kecamatan Kabupaten Kendal" loading="lazy"></iframe>
-        </div>
-        <p class="mt-2 mb-0 small"><b>Gambar 2.</b> Batas administrasi 20 kecamatan (WGS 84 / EPSG:4326)</p>
-      </div>
-      <div class="col-lg-6 text-center">
-        <div class="dark-card rounded p-2">
-          <iframe class="qgis-map-frame" src="maps/peta-bamer/index.html" title="Webmap Peta Luas Panen Bawang Merah 2025" loading="lazy"></iframe>
-        </div>
-        <p class="mt-2 mb-0 small"><b>Gambar 3.</b> Peta tematik luas panen bawang merah tahun 2025</p>
-      </div>
+    <div class="dark-card rounded p-2">
+      <iframe class="qgis-map-frame-wide" src="maps/webgis/index.html" title="WebGIS Luas Panen Bawang Merah Kabupaten Kendal 2025" loading="lazy"></iframe>
     </div>
     <div class="qgis-legend-box mt-3">
-      <div class="text-center text-primary fw-bold small mb-2">Keterangan Peta Bawang Merah (7 Kelas)</div>
+      <div class="text-center text-primary fw-bold small mb-2">Keterangan Peta Bawang Merah (5 Kelas &mdash; Semua Terisi)</div>
       <div class="qgis-legend-grid">
-        <span class="qgis-legend-item"><span class="qgis-swatch" style="background: rgb(192, 192, 192);"></span>Tidak Ada (7)</span>
-        <span class="qgis-legend-item"><span class="qgis-swatch" style="background: rgb(255, 255, 0);"></span>Sangat Sedikit (9)</span>
-        <span class="qgis-legend-item"><span class="qgis-swatch" style="background: rgb(150, 204, 0);"></span>Sedikit (2)</span>
-        <span class="qgis-legend-item"><span class="qgis-swatch" style="background: rgb(170, 255, 127);"></span>Rendah (0)</span>
-        <span class="qgis-legend-item"><span class="qgis-swatch" style="background: rgb(85, 255, 0);"></span>Sedang (0)</span>
-        <span class="qgis-legend-item"><span class="qgis-swatch" style="background: rgb(42, 128, 0);"></span>Banyak (1)</span>
-        <span class="qgis-legend-item"><span class="qgis-swatch" style="background: rgb(0, 51, 0);"></span>Sangat Banyak (1)</span>
+        <span class="qgis-legend-item"><span class="qgis-swatch" style="background: rgb(247, 252, 245);"></span>Tidak ada: 0 ha (7)</span>
+        <span class="qgis-legend-item"><span class="qgis-swatch" style="background: rgb(199, 233, 192);"></span>Sangat rendah: 1&ndash;20 ha (5)</span>
+        <span class="qgis-legend-item"><span class="qgis-swatch" style="background: rgb(116, 196, 118);"></span>Rendah: 21&ndash;100 ha (3)</span>
+        <span class="qgis-legend-item"><span class="qgis-swatch" style="background: rgb(35, 139, 69);"></span>Sedang: 101&ndash;300 ha (3)</span>
+        <span class="qgis-legend-item"><span class="qgis-swatch" style="background: rgb(0, 68, 27);"></span>Tinggi: &gt;300 ha (2)</span>
       </div>
       <div class="class-recap-wrap mt-3">
         <table class="table table-dark table-sm table-striped mb-0">
           <thead><tr><th class="text-primary">Kelas</th><th class="text-primary">Kecamatan dan Luas Panen (ha)</th><th class="text-primary text-center">Jumlah</th></tr></thead>
           <tbody>
-            <tr><td>Sangat banyak</td><td>Gemuh (944)</td><td class="text-center">1</td></tr>
-            <tr><td>Banyak</td><td>Ringinarum (678)</td><td class="text-center">1</td></tr>
-            <tr><td>Sedang / Rendah</td><td><i>Tidak memiliki anggota (jarak nilai yang lebar)</i></td><td class="text-center">0 / 0</td></tr>
-            <tr><td>Sedikit</td><td>Kangkung (291), Pegandon (217)</td><td class="text-center">2</td></tr>
-            <tr><td>Sangat sedikit</td><td>Ngampel (130), Cepiring (98), Sukorejo (72), Weleri (57), Plantungan (16), Kaliwungu Selatan (8), Rowosari (7), Patebon (4), Patean (3)</td><td class="text-center">9</td></tr>
-            <tr><td>Tidak ada</td><td>Boja, Brangsong, Kaliwungu, Kendal, Limbangan, Pageruyung, Singorojo</td><td class="text-center">7</td></tr>
+            <tr><td>Tinggi (&gt;300 ha)</td><td>Gemuh (944), Ringinarum (678)</td><td class="text-center">2</td></tr>
+            <tr><td>Sedang (101&ndash;300 ha)</td><td>Kangkung (291), Pegandon (217), Ngampel (130)</td><td class="text-center">3</td></tr>
+            <tr><td>Rendah (21&ndash;100 ha)</td><td>Cepiring (98), Sukorejo (72), Weleri (57)</td><td class="text-center">3</td></tr>
+            <tr><td>Sangat rendah (1&ndash;20 ha)</td><td>Plantungan (16), Kaliwungu Selatan (8), Rowosari (7), Patebon (4), Patean (3)</td><td class="text-center">5</td></tr>
+            <tr><td>Tidak ada (0 ha)</td><td>Boja, Brangsong, Kaliwungu, Kendal, Limbangan, Pageruyung, Singorojo</td><td class="text-center">7</td></tr>
           </tbody>
         </table>
       </div>
@@ -146,7 +133,7 @@
       <div class="col-6 col-md-3"><div class="stat-mini-card"><div class="val">0&ndash;944 ha</div><div class="lbl">Rentang luas panen</div></div></div>
       <div class="col-6 col-md-3"><div class="stat-mini-card"><div class="val">126,3 ha</div><div class="lbl">Rata-rata / kecamatan</div></div></div>
       <div class="col-6 col-md-3"><div class="stat-mini-card"><div class="val">7,5 ha</div><div class="lbl">Median (sebaran timpang)</div></div></div>
-      <div class="col-6 col-md-3"><div class="stat-mini-card"><div class="val">75,8%</div><div class="lbl">CR3 Top 3 (1.913 ha)</div></div></div>
+      <div class="col-6 col-md-3"><div class="stat-mini-card"><div class="val">100.512 ha</div><div class="lbl">Total luas wilayah (2,51%)</div></div></div>
     </div>
 
     <div class="row g-4 align-items-center">
@@ -155,19 +142,19 @@
           <table class="table table-dark table-striped table-sm align-middle mb-0">
             <thead><tr><th>No</th><th>Kecamatan</th><th class="text-end">Luas (ha)</th><th class="text-end">K<sub>i</sub> (%)</th><th class="text-end">R<sub>i</sub></th><th>Kelas</th></tr></thead>
             <tbody>
-              <tr><td>1</td><td>Gemuh</td><td class="text-end">944</td><td class="text-end">37,4%</td><td class="text-end text-primary fw-bold">7,5&times;</td><td>Sangat banyak</td></tr>
-              <tr><td>2</td><td>Ringinarum</td><td class="text-end">678</td><td class="text-end">26,9%</td><td class="text-end text-primary fw-bold">5,4&times;</td><td>Banyak</td></tr>
-              <tr><td>3</td><td>Kangkung</td><td class="text-end">291</td><td class="text-end">11,5%</td><td class="text-end text-primary fw-bold">2,3&times;</td><td>Sedikit</td></tr>
-              <tr><td>4</td><td>Pegandon</td><td class="text-end">217</td><td class="text-end">8,6%</td><td class="text-end text-primary fw-bold">1,7&times;</td><td>Sedikit</td></tr>
-              <tr><td>5</td><td>Ngampel</td><td class="text-end">130</td><td class="text-end">5,1%</td><td class="text-end text-primary fw-bold">1,0&times;</td><td>Sangat sedikit</td></tr>
-              <tr><td>6</td><td>Cepiring</td><td class="text-end">98</td><td class="text-end">3,9%</td><td class="text-end">0,8&times;</td><td>Sangat sedikit</td></tr>
-              <tr><td>7</td><td>Sukorejo</td><td class="text-end">72</td><td class="text-end">2,9%</td><td class="text-end">0,6&times;</td><td>Sangat sedikit</td></tr>
-              <tr><td>8</td><td>Weleri</td><td class="text-end">57</td><td class="text-end">2,3%</td><td class="text-end">0,5&times;</td><td>Sangat sedikit</td></tr>
-              <tr><td>9</td><td>Plantungan</td><td class="text-end">16</td><td class="text-end">0,6%</td><td class="text-end">0,1&times;</td><td>Sangat sedikit</td></tr>
-              <tr><td>10</td><td>Kaliwungu Selatan</td><td class="text-end">8</td><td class="text-end">0,3%</td><td class="text-end">0,1&times;</td><td>Sangat sedikit</td></tr>
-              <tr><td>11</td><td>Rowosari</td><td class="text-end">7</td><td class="text-end">0,3%</td><td class="text-end">0,1&times;</td><td>Sangat sedikit</td></tr>
-              <tr><td>12</td><td>Patebon</td><td class="text-end">4</td><td class="text-end">0,2%</td><td class="text-end">&lt;0,1&times;</td><td>Sangat sedikit</td></tr>
-              <tr><td>13</td><td>Patean</td><td class="text-end">3</td><td class="text-end">0,1%</td><td class="text-end">&lt;0,1&times;</td><td>Sangat sedikit</td></tr>
+              <tr><td>1</td><td>Gemuh</td><td class="text-end">944</td><td class="text-end">37,4%</td><td class="text-end text-primary fw-bold">7,5&times;</td><td>Tinggi</td></tr>
+              <tr><td>2</td><td>Ringinarum</td><td class="text-end">678</td><td class="text-end">26,9%</td><td class="text-end text-primary fw-bold">5,4&times;</td><td>Tinggi</td></tr>
+              <tr><td>3</td><td>Kangkung</td><td class="text-end">291</td><td class="text-end">11,5%</td><td class="text-end text-primary fw-bold">2,3&times;</td><td>Sedang</td></tr>
+              <tr><td>4</td><td>Pegandon</td><td class="text-end">217</td><td class="text-end">8,6%</td><td class="text-end text-primary fw-bold">1,7&times;</td><td>Sedang</td></tr>
+              <tr><td>5</td><td>Ngampel</td><td class="text-end">130</td><td class="text-end">5,1%</td><td class="text-end text-primary fw-bold">1,0&times;</td><td>Sedang</td></tr>
+              <tr><td>6</td><td>Cepiring</td><td class="text-end">98</td><td class="text-end">3,9%</td><td class="text-end">0,8&times;</td><td>Rendah</td></tr>
+              <tr><td>7</td><td>Sukorejo</td><td class="text-end">72</td><td class="text-end">2,9%</td><td class="text-end">0,6&times;</td><td>Rendah</td></tr>
+              <tr><td>8</td><td>Weleri</td><td class="text-end">57</td><td class="text-end">2,3%</td><td class="text-end">0,5&times;</td><td>Rendah</td></tr>
+              <tr><td>9</td><td>Plantungan</td><td class="text-end">16</td><td class="text-end">0,6%</td><td class="text-end">0,1&times;</td><td>Sangat rendah</td></tr>
+              <tr><td>10</td><td>Kaliwungu Selatan</td><td class="text-end">8</td><td class="text-end">0,3%</td><td class="text-end">0,1&times;</td><td>Sangat rendah</td></tr>
+              <tr><td>11</td><td>Rowosari</td><td class="text-end">7</td><td class="text-end">0,3%</td><td class="text-end">0,1&times;</td><td>Sangat rendah</td></tr>
+              <tr><td>12</td><td>Patebon</td><td class="text-end">4</td><td class="text-end">0,2%</td><td class="text-end">&lt;0,1&times;</td><td>Sangat rendah</td></tr>
+              <tr><td>13</td><td>Patean</td><td class="text-end">3</td><td class="text-end">0,1%</td><td class="text-end">&lt;0,1&times;</td><td>Sangat rendah</td></tr>
               <tr><td>14</td><td>Boja</td><td class="text-end">0</td><td class="text-end">0,0%</td><td class="text-end">0,0&times;</td><td>Tidak ada</td></tr>
               <tr><td>15</td><td>Brangsong</td><td class="text-end">0</td><td class="text-end">0,0%</td><td class="text-end">0,0&times;</td><td>Tidak ada</td></tr>
               <tr><td>16</td><td>Kaliwungu</td><td class="text-end">0</td><td class="text-end">0,0%</td><td class="text-end">0,0&times;</td><td>Tidak ada</td></tr>
@@ -179,15 +166,26 @@
             <tfoot><tr class="fw-bold"><td></td><td>Total</td><td class="text-end">2.525</td><td class="text-end">100%</td><td class="text-end">&mdash;</td><td></td></tr></tfoot>
           </table>
         </div>
-        <p class="small mt-2 mb-0 opacity-75">Hanya <b>5 kecamatan</b> di atas rata-rata kabupaten (126,3 ha): Gemuh, Ringinarum, Kangkung, Pegandon, dan Ngampel.</p>
+        <div class="class-recap-wrap mt-2">
+          <table class="table table-dark table-sm mb-0">
+            <thead><tr><th class="text-primary">Top 5</th><th class="text-primary text-end">Luas Wilayah (ha)</th><th class="text-primary text-end">P<sub>i</sub> (%)</th></tr></thead>
+            <tbody>
+              <tr><td>Ringinarum (678 ha)</td><td class="text-end">2.554</td><td class="text-end text-primary fw-bold">26,55%</td></tr>
+              <tr><td>Gemuh (944 ha)</td><td class="text-end">4.233</td><td class="text-end text-primary fw-bold">22,30%</td></tr>
+              <tr><td>Kangkung (291 ha)</td><td class="text-end">3.540</td><td class="text-end">8,22%</td></tr>
+              <tr><td>Pegandon (217 ha)</td><td class="text-end">3.331</td><td class="text-end">6,51%</td></tr>
+              <tr><td>Ngampel (130 ha)</td><td class="text-end">2.411</td><td class="text-end">5,39%</td></tr>
+            </tbody>
+          </table>
+        </div>
       </div>
       <div class="col-lg-6">
         <div class="dark-card rounded p-3 text-center">
           <img class="img-fluid rounded" src="img/grafik.png" alt="Grafik luas panen per kecamatan">
-          <p class="mt-2 mb-2 small"><b>Gambar 4.</b> Grafik luas panen 13 kecamatan yang memiliki panen</p>
+          <p class="mt-2 mb-0 small"><b>Gambar 4.</b> Grafik luas panen 13 kecamatan yang memiliki panen</p>
         </div>
         <div class="insight-box mt-3">
-          <strong class="text-primary">Pembahasan Pola Spasial:</strong> Luas panen terpusat di bagian tengah wilayah—Gemuh &amp; Ringinarum saja mencapai <b>1.622 ha (64,3%)</b>. Kecamatan di timur laut (Kendal, Brangsong, Kaliwungu) dan selatan (Pageruyung, Singorojo, Boja, Limbangan) kosong. Pola serupa terjadi di Sidoarjo dan Brebes (terkumpul di dataran rendah beririgasi), meski untuk Kendal faktor fisik seperti ketinggian, irigasi, dan jenis tanah masih perlu diuji lebih lanjut.
+          <strong class="text-primary">Pembahasan Pola &amp; Perbandingan:</strong> Gemuh &amp; Ringinarum mencapai <b>1.622 ha (64,3%)</b>, dan bersama Kangkung menjadi <b>1.913 ha (CR3 = 75,8%)</b>. Terhadap luas wilayah, Ringinarum melampaui Gemuh (26,55% vs 22,30%), dan Cepiring (3,86%) ikut melampaui angka kabupaten (2,51%), sedangkan Sukorejo (0,98%) berada di bawah Weleri (1,95%). Pola konsentrasi ini mirip Sidoarjo &amp; Brebes, meski faktor fisik Kendal masih perlu diuji.
         </div>
       </div>
     </div>
@@ -199,68 +197,82 @@
   <div class="container">
     <div class="text-center mb-3 wow fadeIn" data-wow-delay="0.1s">
       <h5 class="text-primary mb-1"><i class="fa fa-leaf me-2"></i>Metodologi &amp; Perhitungan</h5>
-      <h1 class="display-6">Tahapan Penelitian &amp; Rumus Analisis</h1>
+      <h1 class="display-6">Tahapan Penelitian &amp; Empat Rumus Analisis</h1>
     </div>
 
     <div class="row g-2 mb-3">
-      <div class="col-md-6 col-lg-4"><div class="dark-card rounded p-3 h-100"><h6 class="text-primary mb-1">1. Pengumpulan data</h6><p class="mb-0 small">Unduh tabel BPS Kendal &amp; shapefile Lapak GIS. Cek kecocokan 20 nama kecamatan, kelengkapan nilai, dan total 2.525 ha.</p></div></div>
-      <div class="col-md-6 col-lg-4"><div class="dark-card rounded p-3 h-100"><h6 class="text-primary mb-1">2. Penyiapan data</h6><p class="mb-0 small">Ambil kolom bawang merah, ubah strip jadi nol, simpan CSV. Pada shapefile, pilih 20 poligon Kabupaten Kendal.</p></div></div>
+      <div class="col-md-6 col-lg-4"><div class="dark-card rounded p-3 h-100"><h6 class="text-primary mb-1">1. Pengumpulan data</h6><p class="mb-0 small">Unduh tabel BPS Kendal &amp; shapefile BIG (Ina-Geoportal). Cek 20 nama kecamatan, kelengkapan, dan total 2.525 ha.</p></div></div>
+      <div class="col-md-6 col-lg-4"><div class="dark-card rounded p-3 h-100"><h6 class="text-primary mb-1">2. Penyiapan data</h6><p class="mb-0 small">Ambil kolom bawang merah, tanda strip jadi nol, simpan CSV. Pada shapefile, pilih 20 poligon Kabupaten Kendal.</p></div></div>
       <div class="col-md-6 col-lg-4"><div class="dark-card rounded p-3 h-100"><h6 class="text-primary mb-1">3. Penggabungan data</h6><p class="mb-0 small"><i>Attribute join</i> antara CSV dan layer poligon berdasarkan nama kecamatan di QGIS 2.18.18.</p></div></div>
-      <div class="col-md-6 col-lg-4"><div class="dark-card rounded p-3 h-100"><h6 class="text-primary mb-1">4. Pengelompokan &amp; warna</h6><p class="mb-0 small">Klasifikasi manual 7 kelas (<i>graduated</i>) dari Tidak Ada hingga Sangat Banyak.</p></div></div>
-      <div class="col-md-6 col-lg-4"><div class="dark-card rounded p-3 h-100"><h6 class="text-primary mb-1">5. Penyajian hasil</h6><p class="mb-0 small">Peta tematik, tabel kelas, grafik batang, serta WebGIS statis lewat plugin <code>qgis2web</code>.</p></div></div>
-      <div class="col-md-6 col-lg-4"><div class="dark-card rounded p-3 h-100"><h6 class="text-primary mb-1">6. Analisis &amp; kesimpulan</h6><p class="mb-0 small">Baca pola sebaran menggunakan tiga ukuran deskriptif sederhana di bawah ini.</p></div></div>
+      <div class="col-md-6 col-lg-4"><div class="dark-card rounded p-3 h-100"><h6 class="text-primary mb-1">4. Pengelompokan &amp; warna</h6><p class="mb-0 small">Klasifikasi manual <b>lima kelas</b> (<i>graduated</i>) hijau makin gelap untuk luas panen yang makin besar.</p></div></div>
+      <div class="col-md-6 col-lg-4"><div class="dark-card rounded p-3 h-100"><h6 class="text-primary mb-1">5. Penyajian hasil</h6><p class="mb-0 small">Peta tematik, tabel kelas, grafik batang, serta WebGIS interaktif lewat plugin <code>qgis2web</code>.</p></div></div>
+      <div class="col-md-6 col-lg-4"><div class="dark-card rounded p-3 h-100"><h6 class="text-primary mb-1">6. Analisis &amp; kesimpulan</h6><p class="mb-0 small">Baca pola sebaran menggunakan empat ukuran deskriptif: K<sub>i</sub>, CR3, R<sub>i</sub>, dan P<sub>i</sub>.</p></div></div>
     </div>
 
     <div class="row g-3">
-      <div class="col-lg-4">
+      <div class="col-md-6 col-lg-3">
         <div class="formula-card">
           <div>
-            <div class="formula-badge">Persamaan (1) &bull; Kontribusi Kecamatan</div>
+            <div class="formula-badge">Persamaan (1) &bull; Kontribusi</div>
             <div class="formula-math">
               <i>K<sub>i</sub></i> =
               <span class="frac"><span class="num"><i>x<sub>i</sub></i></span><span class="den">&Sigma;<sub><i>j</i>=1</sub><sup><i>n</i></sup> <i>x<sub>j</sub></i></span></span>
               &times; 100%
             </div>
-            <p class="small mb-2">Persentase luas panen kecamatan ke-<i>i</i> terhadap total kabupaten (<i>n</i> = 20).</p>
+            <p class="small mb-2">Porsi luas panen kecamatan ke-<i>i</i> terhadap total kabupaten (<i>n</i> = 20).</p>
           </div>
           <div class="formula-example">
-            <strong>Contoh (Gemuh):</strong><br>
-            944 &divide; 2.525 &times; 100% = <strong>37,4%</strong>
+            <strong>Gemuh:</strong> 944 &divide; 2.525 &times; 100% = <strong>37,4%</strong>
           </div>
         </div>
       </div>
 
-      <div class="col-lg-4">
+      <div class="col-md-6 col-lg-3">
         <div class="formula-card">
           <div>
-            <div class="formula-badge">Persamaan (2) &bull; Konsentrasi Top 3 (CR3)</div>
+            <div class="formula-badge">Persamaan (2) &bull; CR3</div>
             <div class="formula-math">
               CR3 =
-              <span class="frac"><span class="num"><i>x</i><sub>(1)</sub> + <i>x</i><sub>(2)</sub> + <i>x</i><sub>(3)</sub></span><span class="den">&Sigma;<sub><i>j</i>=1</sub><sup><i>n</i></sup> <i>x<sub>j</sub></i></span></span>
+              <span class="frac"><span class="num"><i>x</i><sub>(1)</sub>+<i>x</i><sub>(2)</sub>+<i>x</i><sub>(3)</sub></span><span class="den">&Sigma;<sub><i>j</i>=1</sub><sup><i>n</i></sup> <i>x<sub>j</sub></i></span></span>
               &times; 100%
             </div>
-            <p class="small mb-2">Mengukur porsi gabungan tiga kecamatan dengan luas panen terbesar.</p>
+            <p class="small mb-2">Konsentrasi gabungan tiga kecamatan dengan luas panen terbesar.</p>
           </div>
           <div class="formula-example">
-            <strong>Perhitungan:</strong><br>
-            (944 + 678 + 291) &divide; 2.525 &times; 100% = <strong>75,8%</strong>
+            <strong>Top 3:</strong> 1.913 &divide; 2.525 &times; 100% = <strong>75,8%</strong>
           </div>
         </div>
       </div>
 
-      <div class="col-lg-4">
+      <div class="col-md-6 col-lg-3">
         <div class="formula-card">
           <div>
-            <div class="formula-badge">Persamaan (3) &bull; Rasio thd Rata-rata</div>
+            <div class="formula-badge">Persamaan (3) &bull; Rasio R<sub>i</sub></div>
             <div class="formula-math">
               <i>R<sub>i</sub></i> =
               <span class="frac"><span class="num"><i>x<sub>i</sub></i></span><span class="den"><i>x&#772;</i></span></span>
             </div>
-            <p class="small mb-2">Nilai <i>R<sub>i</sub></i> &gt; 1 berarti di atas rata-rata kabupaten (<i>x&#772;</i> = 2.525 &divide; 20 = 126,3 ha).</p>
+            <p class="small mb-2"><i>R<sub>i</sub></i> &gt; 1 berarti di atas rata-rata kabupaten (<i>x&#772;</i> = 126,3 ha).</p>
           </div>
           <div class="formula-example">
-            <strong>Contoh (Gemuh &amp; Ringinarum):</strong><br>
-            Gemuh: 944 &divide; 126,3 = <strong>7,5&times;</strong> &bull; Ringinarum: <strong>5,4&times;</strong>
+            <strong>Gemuh:</strong> 944 &divide; 126,3 = <strong>7,5&times;</strong>
+          </div>
+        </div>
+      </div>
+
+      <div class="col-md-6 col-lg-3">
+        <div class="formula-card">
+          <div>
+            <div class="formula-badge">Persamaan (4) &bull; Luas Wilayah</div>
+            <div class="formula-math">
+              <i>P<sub>i</sub></i> =
+              <span class="frac"><span class="num"><i>x<sub>i</sub></i></span><span class="den"><i>A<sub>i</sub></i></span></span>
+              &times; 100%
+            </div>
+            <p class="small mb-2">Persentase luas panen terhadap luas geodesik kecamatan (WGS 84).</p>
+          </div>
+          <div class="formula-example">
+            <strong>Ringinarum:</strong> 678 &divide; 2.554 &times; 100% = <strong>26,55%</strong>
           </div>
         </div>
       </div>
@@ -281,19 +293,19 @@
     <div class="row g-3 justify-content-center mb-3">
       <div class="col-md-6 col-lg-3"><div class="dark-card rounded p-3 h-100"><h6 class="text-primary">BPS Kab. Kendal</h6><p class="small mb-2">Data non spasial luas panen 2025 (CSV).</p><a class="text-primary small" href="https://kendalkab.bps.go.id/id/statistics-table/3/YlhOVmIxcG1abmRxVURoS1dFbFVTamhaUml0aWR6MDkjMyMzMzI0/luas-panen-tanaman-sayuran-dan-buah-buahan-semusim-menurut-kecamatan-dan-jenis-tanaman-di-kabupaten-kendal.html?year=2025" target="_blank" rel="noopener">Buka Tabel BPS</a></div></div>
       <div class="col-md-6 col-lg-3"><div class="dark-card rounded p-3 h-100"><h6 class="text-primary">BPS Prov. Jateng</h6><p class="small mb-2">Statistik Pertanian Hortikultura 2023&ndash;2025.</p><a class="text-primary small" href="https://jateng.bps.go.id/id/publication/2026/08/28/c84a1d467f661b0eb8a61f7f/statistik-pertanian-hortikultura-provinsi-jawa-tengah-2023-2025.html" target="_blank" rel="noopener">Buka Publikasi</a></div></div>
-      <div class="col-md-6 col-lg-3"><div class="dark-card rounded p-3 h-100"><h6 class="text-primary">Lapak GIS</h6><p class="small mb-2">Shapefile batas kecamatan, WGS 84 (EPSG:4326).</p><a class="text-primary small" href="https://www.lapakgis.com/p/shapefile.html" target="_blank" rel="noopener">lapakgis.com</a></div></div>
+      <div class="col-md-6 col-lg-3"><div class="dark-card rounded p-3 h-100"><h6 class="text-primary">Badan Informasi Geospasial</h6><p class="small mb-2">Batas administrasi desa/kelurahan (ZIP, WGS 84).</p><a class="text-primary small" href="https://tanahair.indonesia.go.id/portal-web/" target="_blank" rel="noopener">Ina-Geoportal</a></div></div>
       <div class="col-md-6 col-lg-3"><div class="dark-card rounded p-3 h-100"><h6 class="text-primary">QGIS &amp; qgis2web</h6><p class="small mb-2">Pengolahan QGIS 2.18.18 &amp; ekspor WebGIS statis.</p><a class="text-primary small" href="https://qgis.org" target="_blank" rel="noopener">qgis.org</a></div></div>
     </div>
 
     <div class="row g-3 mb-3">
       <div class="col-lg-6">
         <div class="insight-box h-100">
-          <strong class="text-primary">Kesimpulan:</strong> Dari total <b>2.525 ha</b> luas panen bawang merah Kendal 2025 (13 kecamatan ada panen, 7 kosong), produksi sangat terkonsentrasi di bagian tengah (<b>CR3 = 75,8%</b>). Peta tematik dan WebGIS memudahkan pembacaan pola sebaran sebagai informasi awal perencanaan wilayah pertanian.
+          <strong class="text-primary">Kesimpulan:</strong> Dari total <b>2.525 ha</b> luas panen 2025 (13 kecamatan ada panen, 7 kosong) yang dipetakan dalam <b>5 kelas</b>, produksi terpusat di tengah (<b>CR3 = 75,8%</b>). Terhadap luas wilayah, persentase tertinggi berada di <b>Ringinarum (26,55%)</b> disusul Gemuh (<b>22,30%</b>).
         </div>
       </div>
       <div class="col-lg-6">
         <div class="insight-box h-100">
-          <strong class="text-primary">Keterbatasan Penelitian:</strong> Hanya mencakup 1 tahun (2025) dan 1 komoditas tanpa data produksi, produktivitas, tanah, curah hujan, atau irigasi. Batas wilayah memakai Lapak GIS (bukan RBI), dan pembaruan WebGIS memerlukan ekspor ulang dari QGIS; fitur pencarian lokasi &amp; analisis jarak belum tersedia.
+          <strong class="text-primary">Keterbatasan Penelitian:</strong> Hanya 1 tahun (2025) &amp; 1 komoditas tanpa produksi/produktivitas/tanah/curah hujan/irigasi; batas wilayah dari Ina-Geoportal (bukan RBI); batas kelas ditentukan manual; serta persentase luas panen dihitung terhadap luas poligon total (termasuk permukiman &amp; hutan).
         </div>
       </div>
     </div>
@@ -310,17 +322,17 @@
         <li>Yunianto, M. F., Faisol, A., &amp; Vendyansyah, N. (2021). SIG pemetaan hasil produksi tebu dengan metode K-Means di Kabupaten Malang. <i>JATI</i>, 5(2), 573&ndash;580.</li>
         <li>Susanto, A., Kharis, A., &amp; Khotimah, T. (2016). SIG pemetaan lahan pertanian dan komoditi hasil panen Kabupaten Kudus. <i>Jurnal Informatika</i>, 10(2), 1233&ndash;1243.</li>
         <li>Hanifah, N., Herlambang, B. A., &amp; Anam, A. K. (2026). Analisis perubahan luas lahan dan produksi bawang merah menggunakan SIG di Kabupaten Brebes tahun 2023&ndash;2024. <i>Merkurius</i>, 4(1), 142&ndash;154.</li>
-        <li>Oroh, J. F., Lumenta, A. S. M., &amp; Sambul, A. (2019). SIG untuk pemetaan lahan pertanian. Teknik Informatika, Universitas Sam Ratulangi Manado.</li>
-        <li>Sitepu, B. B. F., &amp; Witanti, A. (2023). Pemetaan lahan dan hasil pertanian dengan metode query spatial berbasis GIS di Kabupaten Manggarai. <i>JISAI</i>, 4(1).</li>
-        <li>Nurhapisah, Suhardi, &amp; Bachrul, N. A. (2023). Pemetaan komoditi sayur unggulan di Kabupaten Enrekang menggunakan SIG. <i>Gorontalo Agriculture Technology Journal</i>, 6(1).</li>
-        <li>Nurhapisah, Zaenal, M., Suhardi, Djamaluddin, E., &amp; Nasullah, Y. (2026). Evaluasi kesesuaian lahan tanaman hortikultura menggunakan SIG di Kecamatan Baroko. <i>Plantklopedia</i>.</li>
-        <li>Sari, D. N. I., &amp; Maulida, M. (2026). Analisis potensi lahan pertanian dan perkebunan Kabupaten Hulu Sungai Tengah berbasis SIG. <i>Jurnal INTEKNA</i>, 26(1).</li>
+        <li>Rahmawati, N., Saputra, R., &amp; Sugiharto, A. (2013). SIG pemetaan dan analisis lahan pertanian di Kabupaten Pekalongan. <i>Journal of Informatics and Technology</i>, 2(1), 95&ndash;101.</li>
+        <li>Sitepu, B. B. F., &amp; Witanti, A. (2023). Pemetaan lahan dan hasil pertanian dengan metode query spatial berbasis GIS di Kabupaten Manggarai. <i>JISAI</i>, 4(1), 76&ndash;87.</li>
+        <li>Nurhapisah, Suhardi, &amp; Bachrul, N. A. (2023). Pemetaan komoditi sayur unggulan di Kabupaten Enrekang menggunakan SIG. <i>Gorontalo Agriculture Technology Journal</i>, 6(1), 46&ndash;54.</li>
+        <li>Maku, S., Eraku, S. S., &amp; Masruroh. (2026). Pemetaan persebaran jenis lahan pertanian berbasis SIG di Kecamatan Taluditi. <i>Jurnal Riset dan Pengabdian Interdisipliner</i>, 3(2), 503&ndash;507.</li>
+        <li>Sari, D. N. I., &amp; Maulida, M. (2026). Analisis potensi lahan pertanian dan perkebunan Kabupaten Hulu Sungai Tengah berbasis SIG. <i>Jurnal INTEKNA</i>, 26(1), 31&ndash;41.</li>
         <li>Slamet, A. H. H., Nugrahaini, A. D., Wulandari, S. A., &amp; Pamujiati, A. D. (2026). Pemetaan komoditas hortikultura unggulan di Kabupaten Sidoarjo menggunakan WebGIS. <i>Agro Tatanen</i>, 8(2), 66&ndash;75.</li>
+        <li>Rachman, A. A., Darsanto, &amp; Mukhsin. (2026). Development and evaluation of a web-based GIS for agricultural land management using agile extreme programming. <i>Nuansa Informatika</i>, 20(2), 123&ndash;132.</li>
         <li>Hariyono, J. S., Zahro&rsquo;, H. Z., &amp; Primaswara, R. (2021). Perancangan SIG hasil produksi pertanian bawang merah di Kabupaten Nganjuk menggunakan metode K-Means. <i>JATI</i>, 5(2), 487&ndash;494.</li>
         <li>Syukira, N., Utomo, S. S., Rakhmayanti, D., et al. (2024). Pemetaan lahan pertanian berbasis data spasial menggunakan QGIS di Desa Mojorembun. <i>JPIM</i>, 6(2), 146&ndash;154.</li>
-        <li>Rosita, A. (2007). Pemanfaatan GIS untuk e-agriculture dalam rangka mengatur keseimbangan produksi tanaman holtikultura. <i>SNATI 2007</i>.</li>
-        <li>Rivaldi, A., Irawan, J. D., &amp; Faisol, A. (2023). SIG pemetaan sebaran keluarga miskin menggunakan metode K-Means. <i>JATI</i>, 7(4), 2436&ndash;2442.</li>
-        <li>Lapak GIS. (t.t.). <i>Shapefile peta Indonesia</i>. <a href="https://www.lapakgis.com/p/shapefile.html" target="_blank" rel="noopener">lapakgis.com/p/shapefile.html</a></li>
+        <li>Rosita, A. (2007). Pemanfaatan GIS untuk e-agriculture dalam rangka mengatur keseimbangan produksi tanaman holtikultura. <i>SNATI 2007</i>, hlm. M-7&ndash;M-12.</li>
+        <li>Badan Informasi Geospasial. (t.t.). <i>Data batas wilayah administrasi desa/kelurahan Indonesia</i>. Ina-Geoportal. <a href="https://tanahair.indonesia.go.id/portal-web/" target="_blank" rel="noopener">tanahair.indonesia.go.id/portal-web/</a></li>
       </ol>
     </details>
   </div>
@@ -329,7 +341,7 @@
 <div class="container-fluid footer bg-dark text-light py-5"><div class="container py-4"><div class="row g-5">
 <div class="col-md-6"><h4 class="text-white mb-4">Pembuat</h4><p class="mb-2"><i class="fa fa-user me-3 text-primary"></i>Reikhan Akbar Teguh Saputra (NPM 24670051, Kelas 5B)</p><p class="mb-2"><i class="fa fa-users me-3 text-primary"></i>Bambang Agus Herlambang &bull; Ahmad Khoirul Anam</p><p class="mb-0"><i class="fa fa-university me-3 text-primary"></i>Jurusan Informatika, Universitas PGRI Semarang</p></div>
 <div class="col-md-6"><h4 class="text-white mb-4">Menu</h4><a class="btn btn-link" href="#beranda">Beranda</a><a class="btn btn-link" href="#tentang">Tentang</a><a class="btn btn-link" href="#peta">Peta</a><a class="btn btn-link" href="#data">Data</a><a class="btn btn-link" href="#metode">Metode</a><a class="btn btn-link" href="#sumber">Sumber</a></div></div></div></div>
-<div class="container-fluid copyright py-4 bg-black text-light"><div class="container"><div class="row"><div class="col-md-6 text-center text-md-start mb-3 mb-md-0">&copy; web bamer 2025</div>
+<div class="container-fluid copyright py-4 bg-black text-light"><div class="container"><div class="row"><div class="col-md-6 text-center text-md-start mb-3 mb-md-0">&copy; WebGis Bawang Merah Kendal 2025</div>
 <div class="col-md-6 text-center text-md-end">Designed By <a class="fw-semi-bold text-primary" href="https://htmlcodex.com">HTML Codex</a></div></div></div></div>
 <a href="#" class="btn btn-lg btn-primary btn-lg-square back-to-top"><i class="bi bi-arrow-up"></i></a>
 <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.6.1/jquery.min.js"></script>
